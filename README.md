@@ -14,8 +14,6 @@ The course assigned this as a group project (Group 7), and the repository began 
 | SVM, 28 features | 0.872 | 0.868 | 0.870 | 0.854 |
 | CNN-BiLSTM on ESM-2 | 0.951 | 0.973 | 0.962 | 0.957 |
 
-The benchmark has only 219 positives and comes from a single split, so these numbers have no confidence intervals. Read the ranking as clear and the exact values as approximate. The section on limitations below says what else to keep in mind.
-
 ## Why signal peptides
 
 Signal peptides are short N-terminal sequences that send a protein into the secretory pathway and are then cleaved off. Knowing whether a protein has one matters when annotating new proteomes, when designing proteins for secretion, and when looking for secreted drug targets.
