@@ -4,7 +4,7 @@ MSc Bioinformatics, University of Bologna. Project for the Laboratory of Bioinfo
 
 This repository compares three ways of predicting whether a eukaryotic protein carries an N-terminal signal peptide: a von Heijne position-specific weight matrix, an SVM on hand-crafted biochemical features, and a CNN-BiLSTM on ESM-2 embeddings. All three are trained on the same training set and tested once on the same held-out benchmark.
 
-The course assigned this as a group project (Group 7), and the repository began in autumn 2025 as shared work with Kimia Kanouni and Negin Nilforoosh. In April 2026 I rebuilt the pipeline on my own. The data preparation, exploratory analysis, all three models, the evaluation and the documentation in this repository are my implementation. The UniProt retrieval functions in the step 1 notebook are kept from the group's original version.
+The course assigned this as a group project (Group 7), and the repository began in autumn 2025 as shared work with Kimia Kanouni and Negin Nilforoosh. **In April 2026 I rebuilt the pipeline on my own.** The data preparation, exploratory analysis, all three models, the evaluation and the documentation in this repository are my implementation. The UniProt retrieval functions in the step 1 notebook are kept from the group's original version.
 
 ## Results on the held-out benchmark (2,006 proteins, 219 positives)
 
